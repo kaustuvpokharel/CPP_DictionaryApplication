@@ -3,6 +3,11 @@
 
 namespace seneca {
 
+    class Dictionary
+    {
+        
+    };
+
 }
 
 #endif //SENECA_DICTIONARY_H
